@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cosmic Archive microinteraction state specimens.">
+    <title>Cosmic Archive | Microinteraction Lab</title>
+
+    <!-- Connects the CSS stylesheet -->
+    <link rel="stylesheet" href="microinteraction-lab.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- HEADER -->
+        <header class="page-header">
+            <p class="eyebrow">WEB234 INTERFACE SYSTEM / STATE SPECIMENS / 03 COMPONENTS - 18 STATES</p>
+
+            <h1>Cosmic Archive <span>— Microinteraction Lab</span></h1>
+
+            <p class="intro">
+                Static interaction specimens for implementation.
+                Compare visual feedback, keyboard focus, and unavailable states.
+            </p>
+
+            <div class="color-guide">
+                <span>Background #080B1A</span>
+                <span>Surface #151A30</span>
+                <span>Primary #A78BFA</span>
+                <span>Focus #67E8F9</span>
+                <span>Text #F1F0FF</span>
+                <span>Secondary #B6B9D3</span>
+            </div>
+
+            <p class="design-info">
+                Space Grotesk / 700 Inter / 14–16 px · Radius / 8 px
+            </p>
+        </header>
+
+        <!-- COMPONENT 01: BUTTONS -->
+        <section class="component-section">
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <div>
+                    <h2>Primary action button</h2>
+                    <p>6 STATES / ACTION FEEDBACK</p>
+                </div>
+            </div>
+
+            <div class="specimen-grid">
+
+                <article class="specimen">
+                    <h3>Default</h3>
+                    <span class="state-label">.button</span>
+                    <button class="primary-button">Explore the Archive</button>
+                    <p>Ready to explore. Minimum 52 px target height.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Hover</h3>
+                    <span class="state-label">:hover</span>
+                    <button class="primary-button hover-demo">Explore the Archive</button>
+                    <p>Brighter violet fill with a smooth transition.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Focus</h3>
+                    <span class="state-label">:focus-visible</span>
+                    <button class="primary-button focus-demo">Explore the Archive</button>
+                    <p>Cyan outline with a 3 px offset.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Active</h3>
+                    <span class="state-label">:active</span>
+                    <button class="primary-button active-demo">Explore the Archive</button>
+                    <p>Darker fill and subtle scaling while pressed.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Disabled</h3>
+                    <span class="state-label">:disabled</span>
+                    <button class="primary-button" disabled>Explore the Archive</button>
+                    <p>Reduced opacity and unavailable interaction.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Loading</h3>
+                    <span class="state-label">.loading</span>
+                    <button class="primary-button loading-demo" disabled>
+                        <span class="spinner"></span>
+                        Loading...
+                    </button>
+                    <p>Loading indicator communicates ongoing activity.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- COMPONENT 02: SEARCH FIELDS -->
+        <section class="component-section">
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <div>
+                    <h2>Search field</h2>
+                    <p>7 STATES / INPUT FEEDBACK</p>
+                </div>
+            </div>
+
+            <div class="specimen-grid">
+
+                <article class="specimen">
+                    <h3>Default</h3>
+                    <span class="state-label">input</span>
+                    <input class="search-field" type="text" placeholder="Search the archive...">
+                    <p>Standard search field with placeholder text.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Hover</h3>
+                    <span class="state-label">:hover</span>
+                    <input class="search-field hover-demo" type="text" placeholder="Search the archive...">
+                    <p>Border becomes brighter when hovered.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Focus</h3>
+                    <span class="state-label">:focus-visible</span>
+                    <input class="search-field focus-demo" type="text" placeholder="Search the archive...">
+                    <p>Cyan focus outline improves visibility.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Active</h3>
+                    <span class="state-label">:active</span>
+                    <input class="search-field active-demo" type="text" placeholder="Search the archive...">
+                    <p>Shows a highlighted border when selected.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Disabled</h3>
+                    <span class="state-label">:disabled</span>
+                    <input class="search-field" type="text" placeholder="Search unavailable..." disabled>
+                    <p>Reduced contrast and unavailable input.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Error</h3>
+                    <span class="state-label">:invalid</span>
+                    <input class="search-field error-demo" type="email" value="invalid-email" aria-invalid="true">
+                    <p class="error-message">Please enter a valid email address.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Success</h3>
+                    <span class="state-label">.success</span>
+                    <input class="search-field success-demo" type="text" value="Cosmic Archive">
+                    <p class="success-message">Search input accepted.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- COMPONENT 03: NAVIGATION -->
+        <section class="component-section">
+            <div class="section-heading">
+                <span class="section-number">03</span>
+                <div>
+                    <h2>Navigation links</h2>
+                    <p>5 STATES / NAVIGATION FEEDBACK</p>
+                </div>
+            </div>
+
+            <div class="specimen-grid">
+
+                <article class="specimen">
+                    <h3>Default</h3>
+                    <span class="state-label">.nav-link</span>
+                    <a href="#archive" class="nav-link">Explore Archive →</a>
+                    <p>Standard navigation link.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Hover</h3>
+                    <span class="state-label">:hover</span>
+                    <a href="#archive" class="nav-link hover-demo">Explore Archive →</a>
+                    <p>Color and underline change on hover.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Focus</h3>
+                    <span class="state-label">:focus-visible</span>
+                    <a href="#archive" class="nav-link focus-demo">Explore Archive →</a>
+                    <p>Visible cyan keyboard focus outline.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Active</h3>
+                    <span class="state-label">:active</span>
+                    <a href="#archive" class="nav-link active-demo">Explore Archive →</a>
+                    <p>Changes appearance while being pressed.</p>
+                </article>
+
+                <article class="specimen">
+                    <h3>Current Page</h3>
+                    <span class="state-label">aria-current</span>
+                    <a href="#archive" class="nav-link" aria-current="page">Explore Archive →</a>
+                    <p>Highlights the currently selected page.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- IMPLEMENTATION GUIDE -->
+        <section class="guide-section" id="archive">
+            <h2>Implementation Guide</h2>
+            <p>
+                These interaction states use CSS pseudo-classes,
+                transitions, and accessibility attributes.
+            </p>
+
+            <ul>
+                <li><strong>:hover</strong> — pointer interaction</li>
+                <li><strong>:focus-visible</strong> — keyboard navigation</li>
+                <li><strong>:active</strong> — pressed interaction</li>
+                <li><strong>:disabled</strong> — unavailable controls</li>
+                <li><strong>aria-current</strong> — identifies the current page</li>
+                <li><strong>aria-invalid</strong> — identifies invalid input</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Cosmic Archive · WEB234 Microinteraction Lab · 2026</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
