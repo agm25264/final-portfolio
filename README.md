@@ -38,6 +38,10 @@ The project section contains ten entries:
 
 Project screenshots and documents are kept in the existing asset folders. The project cards and galleries load these with relative paths.
 
+## Assignment 7 draft specification
+
+Place the draft specification file in the `files/` folder. The folder currently contains only a placeholder so Git tracks it; after adding your file, stage, commit, and push the new file to include it in the GitHub repository.
+
 ## AI Tools & Development Workflow
 
 The portfolio describes the use of ChatGPT, GitHub Copilot, and Figma Make for brainstorming, learning, coding support, and design exploration. It also explains review and testing practices for responsible AI use.
